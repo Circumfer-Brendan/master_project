@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "OS_MBOX.C": "cpp",
+        "OS_FLAG.C": "cpp",
+        "OS_CORE.C": "cpp"
+    }
+}

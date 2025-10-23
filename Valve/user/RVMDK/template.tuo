@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="Windows-1252" ?>
+<TKStudioOptions Version="3.00" Author="YinHandong[Òüº®¶¬]">
+    <Projects OPTPES="96,0,0,0,0,0,96,0,0,0,0,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,96,0,0,0,2,0,0,">
+        <Project ProjectGUID="{F8760411-3B29-44a8-AFD7-131CFBA61035}" Name="template" ACTCFG="Target 1">
+            <TARGOPT Name="Target 1" OPTDF="0">
+                <OPTFFF VAL="&lt;..\main.c&gt; {0,1,-1,-1,0,0,1230,385,283,7159}" />
+                <OPTFFF VAL="&lt;..\MainTask.c&gt; {2,3,-1,-1,22,27,1252,391,484,9424}" />
+                <OPTFFF VAL="&lt;..\nokia5110\nokia_5110.c&gt; {0,1,-1,-1,44,54,1274,418,414,21073}" />
+                <OPTFFF VAL="&lt;..\HARDWARE\sys.c&gt; {0,1,-1,-1,66,81,1296,445,0,15}" />
+                <OPTFFF VAL="&lt;..\HARDWARE\sys.h&gt; {0,1,-1,-1,88,108,1318,472,58,2171}" />
+            </TARGOPT>
+        </Project>
+    </Projects>
+</TKStudioOptions>

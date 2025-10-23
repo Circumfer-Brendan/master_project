@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="Windows-1252" ?>
+<TKStudioProject Name="template" BuildTool="15" ToolVer="" Version="3.00" Author="YinHandong[Òüº®¶¬]" ProjectGUID="{F8760411-3B29-44a8-AFD7-131CFBA61035}">
+    <Configurations>
+        <Configuration Name="Target 1" OPTDBG="1,-1,1,0,1,1,()" DEVICE="STM32F103CB" VENDOR="STMicroelectronics" FAMINY="3" CPU='CPU=IRAM(0x20000000-0x20004FFF) IROM(0x8000000-0x801FFFF) CLOCK(8000000) CPUTYPE(&quot;Cortex-M3&quot;)' RGF='REGFILE=stm32f10x_lib.h(&quot;ST\STM32F10x&quot;)' MONDL='MON=SARMCM3.DLL TARMSTM.DLL(&quot;-pSTM32F10x&quot;)' SIMDL='SIM=SARMCM3.DLL  DARMSTM.DLL(&quot;-pSTM32F103CB&quot;)' SIMCLK="24.000000" OP="0" XROM="0,0,0,0#0,0,0,0#0,0,0,0" XRAM="0,0,0,0#0,0,0,0#0,0,0,0" OldName="Target 1" OutBig="0" McLib="0" CLK="24.000000" Cross="0" IROM="1,0x08000000,0x00020000,1#0,0,0,0" IRAM="1,0x20000000,0x00005000,0#0,0,0,0" OldCPU="STM32F103CB">
+            <MDK_Output OutName="0,.\Target 1\template" OutType="1" OutBatch="0" OutHex="1" OutList="0,.\Target 1" Debug="1" Browse="1" />
+            <MDK_User BfC="0,()#0,()" BfB="0,()#0,()" AfB="0,()#0,()" Beep="1" SDebug="0" />
+            <MDK_CParam Def="USE_STDPERIPH_DRIVER" uDef="" Inc="..\;..\..\Libraries\CMSIS\CM3\CoreSupport;..\..\Libraries\CMSIS\CM3\DeviceSupport\ST\STM32F10x;..\..\Libraries\STM32F10x_StdPeriph_Driver\inc;..\..\Libraries\UCOSII\CONFIG;..\..\Libraries\UCOSII\CORE;..\..\Libraries\UCOSII\PORT;..\..\Libraries\HARDWARE;..\HARDWARE;..\nokia5110" Misc="" Opt="0,0" Code="0,1,0,0,0,0" Language="0,0,0,0" List="0" />
+            <MDK_AsmParam Def="" uDef="" Inc="" Misc="" Code="1,0,0,0,0,0" Language="0" List="1,1" />
+            <MDK_Linker Misc="" UseDef="1" Code="0,0,0,1,()" Sct="" List="1,1,1,1,1,1,1,1,1" first="" />
+            <MDK_Debug DbgType="0" sfSIM="0,1,(),()" hwSIM="1,1,1,()" Drv="(),()" SrvOpt="" />
+            <DeviceProperties Item0='CPU=IRAM(0x20000000-0x20004FFF) IROM(0x8000000-0x801FFFF) CLOCK(8000000) CPUTYPE(&quot;Cortex-M3&quot;)' Item1='FLDLL=UL2CM3(-O14 -S0 -C0 -N00(&quot;ARM Cortex-M3&quot;) -D00(1BA00477) -L00(4) -FO7 -FD20000000 -FC800 -FN1 -FF0STM32F10x_128 -FS08000000 -FL020000)' Item2='MON=SARMCM3.DLL TARMSTM.DLL(&quot;-pSTM32F10x&quot;)' Item3='REGFILE=stm32f10x_lib.h(&quot;ST\STM32F10x&quot;)' Item4='SFILE=&quot;STARTUP\ST\startup_stm32f10x_md.s&quot; (&quot;STM32 Medium Density Line Startup Code&quot;)' Item5='SIM=SARMCM3.DLL  DARMSTM.DLL(&quot;-pSTM32F103CB&quot;)' />
+            <DeviceDescription Description="ARM 32-bit Cortex-M3 Microcontroller, 72MHz, 128kB Flash, 20kB SRAM,&#x0D;&#x0A;PLL, Embedded Internal RC 8MHz and 32kHz, Real-Time Clock,&#x0D;&#x0A;Nested Interrupt Controller, Power Saving Modes, JTAG and SWD,&#x0D;&#x0A;3 Synch. 16-bit Timers with Input Capture, Output Compare and PWM,&#x0D;&#x0A;16-bit 6-ch Advanced Timer, 2 16-bit Watchdog Timers, SysTick Timer,&#x0D;&#x0A;2 SPI, 2 I2C, 3 USART, USB 2.0 Full Speed Interface, CAN 2.0B Active,&#x0D;&#x0A;2 12-bit 10-ch A/D Converter, Fast I/O Ports" />
+        </Configuration>
+    </Configurations>
+    <Files>
+        <Filter Name="RVMDK">
+            <File RelativePath=".\startup_stm32f10x_hd.s" FileType="2" Output="startup_stm32f10x_hd.o" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="CMSIS">
+            <File RelativePath="..\CMSIS\system_stm32f10x.c" FileType="1" Output="system_stm32f10x.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\CMSIS\core_cm3.c" FileType="1" Output="core_cm3.o" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="User">
+            <File RelativePath="..\Modbus_RTU.c" FileType="1" Output="Modbus_RTU.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\MainTask.c" FileType="1" Output="MainTask.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\stm32f10x_it.c" FileType="1" Output="stm32f10x_it.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\main.c" FileType="1" Output="main.o" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="Lib">
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_wwdg.c" FileType="1" Output="stm32f10x_wwdg.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_usart.c" FileType="1" Output="stm32f10x_usart.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_tim.c" FileType="1" Output="stm32f10x_tim.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_systick.c" FileType="1" Output="stm32f10x_systick.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_spi.c" FileType="1" Output="stm32f10x_spi.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_sdio.c" FileType="1" Output="stm32f10x_sdio.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_rtc.c" FileType="1" Output="stm32f10x_rtc.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_rcc.c" FileType="1" Output="stm32f10x_rcc.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_pwr.c" FileType="1" Output="stm32f10x_pwr.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_iwdg.c" FileType="1" Output="stm32f10x_iwdg.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_i2c.c" FileType="1" Output="stm32f10x_i2c.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_gpio.c" FileType="1" Output="stm32f10x_gpio.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_fsmc.c" FileType="1" Output="stm32f10x_fsmc.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_flash.c" FileType="1" Output="stm32f10x_flash.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_exti.c" FileType="1" Output="stm32f10x_exti.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_dma.c" FileType="1" Output="stm32f10x_dma.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_dbgmcu.c" FileType="1" Output="stm32f10x_dbgmcu.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_dac.c" FileType="1" Output="stm32f10x_dac.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_crc.c" FileType="1" Output="stm32f10x_crc.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_cec.c" FileType="1" Output="stm32f10x_cec.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_can.c" FileType="1" Output="stm32f10x_can.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_bkp.c" FileType="1" Output="stm32f10x_bkp.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\stm32f10x_adc.c" FileType="1" Output="stm32f10x_adc.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\STM32F10x_StdPeriph_Driver\src\misc.c" FileType="1" Output="misc.o" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="uC/OS-II CORE">
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_TIME.C" FileType="1" Output="OS_TIME.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_TASK.C" FileType="1" Output="OS_TASK.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_SEM.C" FileType="1" Output="OS_SEM.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_Q.C" FileType="1" Output="OS_Q.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_MUTEX.C" FileType="1" Output="OS_MUTEX.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_MEM.C" FileType="1" Output="OS_MEM.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_MBOX.C" FileType="1" Output="OS_MBOX.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_FLAG.C" FileType="1" Output="OS_FLAG.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CORE\OS_CORE.C" FileType="1" Output="OS_CORE.o" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="uC/OS-II PORT">
+            <File RelativePath="..\..\Libraries\UCOSII\PORT\os_cpu_a.asm" FileType="2" Output="os_cpu_a.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\PORT\os_cpu.h" FileType="4" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\PORT\os_cpu_c.c" FileType="1" Output="os_cpu_c.o" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="uC/OS-II CONFIG">
+            <File RelativePath="..\..\Libraries\UCOSII\CONFIG\os_cfg.h" FileType="4" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\..\Libraries\UCOSII\CONFIG\includes.h" FileType="4" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="HARDWARE">
+            <File RelativePath="..\HARDWARE\crc.c" FileType="1" Output="crc.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\HARDWARE\UserFlash.c" FileType="1" Output="UserFlash.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\HARDWARE\usart.c" FileType="1" Output="usart.o" ro="0" bss="0" rw="0" />
+            <File RelativePath="..\HARDWARE\sys.c" FileType="1" Output="sys.o" ro="0" bss="0" rw="0" />
+        </Filter>
+        <Filter Name="Nokia5110">
+            <File RelativePath="..\nokia5110\nokia_5110.c" FileType="1" Output="nokia_5110.o" ro="0" bss="0" rw="0" />
+        </Filter>
+    </Files>
+</TKStudioProject>
